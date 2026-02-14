@@ -1,0 +1,6 @@
+@Spotify.Party_HostAddress = http://localhost:5044
+
+GET {{Spotify.Party_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
